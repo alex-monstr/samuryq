@@ -1,0 +1,1024 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0c090e">
+
+    <title>SAMURYQ — FireGuard AI</title>
+
+    <meta name="description"
+        content="SAMURYQ — команда разработчиков проекта FireGuard AI. Робототехника, искусственный интеллект, экология и защита природы.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <a href="#home" class="logo">
+            SAMU<span>RYQ.</span>
+        </a>
+
+        <nav class="navigation" id="navigation">
+
+            <a href="#home" data-i18n="navHome">Главная</a>
+
+            <a href="#about" data-i18n="navAbout">О проекте</a>
+
+            <a href="#team" data-i18n="navTeam">Команда</a>
+
+            <a href="#robot" data-i18n="navRobot">Робот</a>
+
+            <a href="#gallery" data-i18n="navGallery">Галерея</a>
+
+        </nav>
+
+        <<div class="header-actions">
+    <button class="language-btn" id="languageBtn">
+        KZ
+    </button>
+
+    <button class="menu-btn" id="menuBtn"
+        aria-label="Открыть меню"
+        aria-expanded="false">
+        ☰
+    </button>
+
+</div>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-glow"></div>
+
+            <div class="hero-content">
+
+                <div class="hero-label">
+
+                    <span class="pulse"></span>
+
+                    <span data-i18n="heroLabel">
+                        ЭКОЛОГИЯ · ТЕХНОЛОГИИ · БУДУЩЕЕ
+                    </span>
+
+                </div>
+
+                <h1>
+
+                    <span data-i18n="heroTitle1">
+                        МЫ СОЗДАЁМ
+                    </span>
+
+                    <span class="pink-text" data-i18n="heroTitle2">
+                        БУДУЩЕЕ.
+                    </span>
+
+                </h1>
+
+                <p class="hero-description" data-i18n="heroDescription">
+                    Мы — SAMURYQ. Команда, которая объединяет
+                    технологии, искусственный интеллект,
+                    робототехнику и заботу об окружающей среде.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#about" class="primary-btn" data-i18n="heroButton">
+                        О проекте FireGuard AI ↗
+                    </a>
+
+                    <a href="#team" class="secondary-btn" data-i18n="teamButton">
+                        Наша команда
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-visual">
+
+                <div class="visual-circle circle-one"></div>
+                <div class="visual-circle circle-two"></div>
+                <div class="visual-circle circle-three"></div>
+
+                <div class="visual-center">
+                    <span>✿</span>
+                </div>
+
+                <div class="visual-caption">
+                    PROTECT THE BIOSPHERE
+                </div>
+
+            </div>
+
+
+            <div class="hero-bottom">
+
+                <span>01 / 05</span>
+
+                <span data-i18n="scrollText">
+                    ЛИСТАЙТЕ ВНИЗ ↓
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT PROJECT -->
+
+        <section class="section about-section" id="about">
+
+            <div class="section-label">
+                01 — ABOUT OUR PROJECT
+            </div>
+
+            <div class="about-grid">
+
+                <div>
+
+                    <h2 class="section-title" data-i18n="aboutTitle">
+                        FIREGUARD<br>
+                        <span class="pink-text">AI.</span>
+                    </h2>
+
+                </div>
+
+
+                <div class="about-text">
+
+                    <p data-i18n="aboutDescription">
+                        FireGuard AI — интеллектуальная система
+                        раннего обнаружения пожаров. Автономный робот
+                        использует ESP32-CAM и Google Gemini,
+                        чтобы обнаруживать возможное возгорание,
+                        проверять его и отправлять человеку
+                        фотографию тревоги в Telegram.
+                    </p>
+
+                    <a href="#robot" class="text-link" data-i18n="learnMore">
+                        Узнать, как работает робот ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="about-banner">
+
+                <div class="banner-overlay"></div>
+
+                <div class="banner-content">
+
+                    <span data-i18n="bannerSmall">
+                        OUR MISSION
+                    </span>
+
+                    <h3 data-i18n="bannerTitle">
+                        ЗАЩИТА БИОСФЕРЫ —<br>
+                        НАША ОБЩАЯ ЦЕЛЬ.
+                    </h3>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- VALUES -->
+
+        <section class="section values-section">
+
+            <div class="section-label">
+                02 — OUR VALUES
+            </div>
+
+            <h2 class="section-title" data-i18n="valuesTitle">
+                ЧТО НАС <span class="pink-text">ОБЪЕДИНЯЕТ?</span>
+            </h2>
+
+
+            <div class="values-grid">
+
+                <article class="value-card">
+
+                    <div class="value-icon">🌱</div>
+
+                    <h3 data-i18n="value1Title">
+                        Экология
+                    </h3>
+
+                    <p data-i18n="value1Text">
+                        Защита лесов, степей и окружающей среды от пожаров.
+                    </p>
+
+                    <span class="card-number">01</span>
+
+                </article>
+
+
+                <article class="value-card">
+
+                    <div class="value-icon">⚙️</div>
+
+                    <h3 data-i18n="value2Title">
+                        Инновации
+                    </h3>
+
+                    <p data-i18n="value2Text">
+                        Искусственный интеллект, робототехника и современные технологии.
+                    </p>
+
+                    <span class="card-number">02</span>
+
+                </article>
+
+
+                <article class="value-card">
+
+                    <div class="value-icon">🤝</div>
+
+                    <h3 data-i18n="value3Title">
+                        Команда
+                    </h3>
+
+                    <p data-i18n="value3Text">
+                        Восемь участников, одна цель и общая ответственность.
+                    </p>
+
+                    <span class="card-number">03</span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- TEAM -->
+
+        <section class="section team-section" id="team">
+
+            <div class="section-label" data-i18n="teamLabel">
+                03 — OUR TEAM
+            </div>
+
+            <div class="section-heading">
+
+                <div>
+
+                    <h2 class="section-title" data-i18n="teamTitle">
+                        ЛЮДИ ЗА <span class="pink-text">ИДЕЕЙ.</span>
+                    </h2>
+
+                    <p class="section-subtitle" data-i18n="teamSubtitle">
+                        Познакомьтесь с участниками команды SAMURYQ.
+                    </p>
+
+                </div>
+
+                <div class="team-count">
+                    08
+                    <span data-i18n="members">MEMBERS</span>
+                </div>
+
+            </div>
+
+
+            <div class="team-grid">
+
+                <!-- MEMBER 1 -->
+
+                <article class="member-card">
+
+                    <div class="member-image">
+
+                        <img src="images/mansur.jpeg"
+                             alt="Бахытжанов Мансұр"
+                             loading="lazy">
+
+                        <span class="member-number">01</span>
+
+                    </div>
+
+                    <div class="member-info">
+
+                        <h3>Бахытжанов Мансұр</h3>
+
+                        <p data-i18n="role1">
+                            Капитан · Код Robogame
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- MEMBER 2 -->
+
+                <article class="member-card">
+
+                    <div class="member-image">
+
+                        <img src="images/amir.jpeg"
+                             alt="Мұрат Әмір"
+                             loading="lazy">
+
+                        <span class="member-number">02</span>
+
+                    </div>
+
+                    <div class="member-info">
+
+                        <h3>Мұрат Әмір</h3>
+
+                        <p data-i18n="role2">
+                            Участник команды
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- MEMBER 3 -->
+
+                <article class="member-card">
+
+                    <div class="member-image">
+
+                        <img src="images/rayana.jpeg"
+                             alt="Қожахмет Раяна"
+                             loading="lazy">
+
+                        <span class="member-number">03</span>
+
+                    </div>
+
+                    <div class="member-info">
+
+                        <h3>Қожахмет Раяна</h3>
+
+                        <p data-i18n="role3">
+                            Дизайнер
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- MEMBER 4 -->
+
+                <article class="member-card">
+
+                    <div class="member-image">
+
+                        <img src="images/dimash.jpeg"
+                             alt="Бауыржан Димаш"
+                             loading="lazy">
+
+                        <span class="member-number">04</span>
+
+                    </div>
+
+                    <div class="member-info">
+
+                        <h3>Бауыржан Димаш</h3>
+
+                        <p data-i18n="role4">
+                            Разработка насадок робота
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- MEMBER 5 -->
+
+                <article class="member-card">
+
+                    <div class="member-image">
+
+                        <img src="images/abubakir.jpeg"
+                             alt="Сыдық Абубакир"
+                             loading="lazy">
+
+                        <span class="member-number">05</span>
+
+                    </div>
+
+                    <div class="member-info">
+
+                        <h3>Сыдық Абубакир</h3>
+
+                        <p data-i18n="role5">
+                            Макет и проект
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- MEMBER 6 -->
+
+                <article class="member-card">
+
+                    <div class="member-image">
+
+                        <img src="images/bereket.jpeg"
+                             alt="Серік Берекет"
+                             loading="lazy">
+
+                        <span class="member-number">06</span>
+
+                    </div>
+
+                    <div class="member-info">
+
+                        <h3>Серік Берекет</h3>
+
+                        <p data-i18n="role6">
+                            Помощник по макету
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- MEMBER 7 -->
+
+                <article class="member-card">
+
+                    <div class="member-image">
+
+                        <img src="images/aizere.jpeg"
+                             alt="Сұлтан Айзере"
+                             loading="lazy">
+
+                        <span class="member-number">07</span>
+
+                    </div>
+
+                    <div class="member-info">
+
+                        <h3>Сұлтан Айзере</h3>
+
+                        <p data-i18n="role7">
+                            SMM · Instagram · TikTok
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- MEMBER 8 -->
+
+                <article class="member-card">
+
+                    <div class="member-image">
+
+                        <img src="images/alikhan.jpeg"
+                             alt="Серікбай Алихан"
+                             loading="lazy">
+
+                        <span class="member-number">08</span>
+
+                    </div>
+
+                    <div class="member-info">
+
+                        <h3>Серікбай Алихан</h3>
+
+                        <p data-i18n="role8">
+                            Сайт и код проекта
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ROBOT / FIREGUARD AI -->
+
+        <section class="section robot-section" id="robot">
+
+            <div class="section-label" data-i18n="robotLabel">
+                04 — OUR TECHNOLOGY
+            </div>
+
+            <div class="robot-grid">
+
+                <div class="robot-visual">
+
+                    <img
+                        src="images/fireguard-robot.jpeg"
+                        alt="Робот FireGuard AI"
+                        style="width:100%; height:100%; object-fit:cover; border-radius:14px;"
+                        loading="lazy"
+                    >
+
+                </div>
+
+
+                <div class="robot-content">
+
+                    <span class="pink-text small-label" data-i18n="robotSmall">
+                        ENGINEERING & INNOVATION
+                    </span>
+
+                    <h2 class="section-title" data-i18n="robotTitle">
+                        FIREGUARD<br>
+                        <span class="pink-text">AI.</span>
+                    </h2>
+
+                    <p data-i18n="robotDescription">
+                        FireGuard AI — автономный робот для раннего обнаружения пожаров.
+                        Он самостоятельно наблюдает за территорией, обнаруживает
+                        подозрительные участки, фотографирует их и отправляет
+                        изображение в Google Gemini для проверки.
+                    </p>
+
+                    <a href="#features" class="primary-btn" data-i18n="robotButton">
+                        Возможности робота ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURES -->
+
+        <section class="section values-section" id="features">
+
+            <div class="section-label" data-i18n="featuresLabel">
+                05 — ROBOT FEATURES
+            </div>
+
+            <h2 class="section-title" data-i18n="featuresTitle">
+                ВОЗМОЖНОСТИ <span class="pink-text">РОБОТА.</span>
+            </h2>
+
+
+            <div class="values-grid">
+
+                <article class="value-card">
+
+                    <div class="value-icon">🧠</div>
+
+                    <h3 data-i18n="feature1Title">
+                        ИИ-распознавание
+                    </h3>
+
+                    <p data-i18n="feature1Text">
+                        Google Gemini анализирует фотографию и помогает
+                        отличить настоящее пламя от солнца, ламп и других объектов.
+                    </p>
+
+                    <span class="card-number">01</span>
+
+                </article>
+
+
+                <article class="value-card">
+
+                    <div class="value-icon">📲</div>
+
+                    <h3 data-i18n="feature2Title">
+                        Telegram-оповещение
+                    </h3>
+
+                    <p data-i18n="feature2Text">
+                        При подтверждении возможного пожара система отправляет
+                        человеку фотографию и уведомление.
+                    </p>
+
+                    <span class="card-number">02</span>
+
+                </article>
+
+
+                <article class="value-card">
+
+                    <div class="value-icon">📱</div>
+
+                    <h3 data-i18n="feature3Title">
+                        Управление с телефона
+                    </h3>
+
+                    <p data-i18n="feature3Text">
+                        Встроенный сайт управления позволяет просматривать
+                        изображение с камеры и управлять движением робота через Wi-Fi.
+                    </p>
+
+                    <span class="card-number">03</span>
+
+                </article>
+
+
+                <article class="value-card">
+
+                    <div class="value-icon">🔋</div>
+
+                    <h3 data-i18n="feature4Title">
+                        Автономная работа
+                    </h3>
+
+                    <p data-i18n="feature4Text">
+                        Робот работает от повербанка и не нуждается
+                        в постоянном подключении к розетке.
+                    </p>
+
+                    <span class="card-number">04</span>
+
+                </article>
+
+
+                <article class="value-card">
+
+                    <div class="value-icon">🌡️</div>
+
+                    <h3 data-i18n="feature5Title">
+                        Датчики
+                    </h3>
+
+                    <p data-i18n="feature5Text">
+                        Датчики температуры, влажности и расстояния
+                        помогают контролировать окружающую среду и препятствия.
+                    </p>
+
+                    <span class="card-number">05</span>
+
+                </article>
+
+
+                <article class="value-card">
+
+                    <div class="value-icon">🛡️</div>
+
+                    <h3 data-i18n="feature6Title">
+                        Двухэтапная проверка
+                    </h3>
+
+                    <p data-i18n="feature6Text">
+                        Сначала робот ищет подозрительное пятно самостоятельно,
+                        затем облачный искусственный интеллект проверяет фотографию.
+                    </p>
+
+                    <span class="card-number">06</span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- HOW IT WORKS -->
+
+        <section class="section about-section" id="how-it-works">
+
+            <div class="section-label" data-i18n="stepsLabel">
+                06 — HOW IT WORKS
+            </div>
+
+            <h2 class="section-title" data-i18n="stepsTitle">
+                КАК ЭТО <span class="pink-text">РАБОТАЕТ?</span>
+            </h2>
+
+
+            <div class="values-grid">
+
+                <article class="value-card">
+
+                    <div class="value-icon">🔍</div>
+
+                    <h3 data-i18n="step1Title">
+                        Обнаружение
+                    </h3>
+
+                    <p data-i18n="step1Text">
+                        Камера робота наблюдает за территорией
+                        и ищет подозрительные участки, похожие на пламя.
+                    </p>
+
+                    <span class="card-number">01</span>
+
+                </article>
+
+
+                <article class="value-card">
+
+                    <div class="value-icon">🤖</div>
+
+                    <h3 data-i18n="step2Title">
+                        Проверка ИИ
+                    </h3>
+
+                    <p data-i18n="step2Text">
+                        Робот делает фотографию и отправляет её
+                        в Google Gemini для анализа.
+                    </p>
+
+                    <span class="card-number">02</span>
+
+                </article>
+
+
+                <article class="value-card">
+
+                    <div class="value-icon">🚨</div>
+
+                    <h3 data-i18n="step3Title">
+                        Оповещение
+                    </h3>
+
+                    <p data-i18n="step3Text">
+                        Если ИИ подтверждает вероятность настоящего пламени
+                        выше установленного порога, Telegram получает тревогу с фотографией.
+                    </p>
+
+                    <span class="card-number">03</span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- TECHNOLOGIES -->
+
+        <section class="section values-section" id="technologies">
+
+            <div class="section-label" data-i18n="techLabel">
+                07 — TECHNOLOGIES
+            </div>
+
+            <h2 class="section-title" data-i18n="techTitle">
+                ТЕХНОЛОГИИ <span class="pink-text">ПРОЕКТА.</span>
+            </h2>
+
+            <div class="values-grid">
+
+                <article class="value-card">
+                    <div class="value-icon">📷</div>
+                    <h3>ESP32-CAM</h3>
+                    <p data-i18n="tech1">Основной контроллер робота с камерой OV2640.</p>
+                    <span class="card-number">01</span>
+                </article>
+
+                <article class="value-card">
+                    <div class="value-icon">💻</div>
+                    <h3>Arduino IDE / C++</h3>
+                    <p data-i18n="tech2">Разработка программы управления роботом.</p>
+                    <span class="card-number">02</span>
+                </article>
+
+                <article class="value-card">
+                    <div class="value-icon">🧠</div>
+                    <h3>Google Gemini</h3>
+                    <p data-i18n="tech3">Искусственный интеллект для проверки фотографий.</p>
+                    <span class="card-number">03</span>
+                </article>
+
+                <article class="value-card">
+                    <div class="value-icon">📩</div>
+                    <h3>Telegram API</h3>
+                    <p data-i18n="tech4">Отправка фотографий и уведомлений о возможном пожаре.</p>
+                    <span class="card-number">04</span>
+                </article>
+
+                <article class="value-card">
+                    <div class="value-icon">🌐</div>
+                    <h3>HTML / CSS / JS</h3>
+                    <p data-i18n="tech5">Создание сайта для управления роботом.</p>
+                    <span class="card-number">05</span>
+                </article>
+
+                <article class="value-card">
+                    <div class="value-icon">⚙️</div>
+                    <h3>L298N / DHT / HC-SR04</h3>
+                    <p data-i18n="tech6">Управление моторами и сбор данных с датчиков.</p>
+                    <span class="card-number">06</span>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESULTS -->
+
+        <section class="section about-section" id="results">
+
+            <div class="section-label" data-i18n="resultsLabel">
+                08 — OUR RESULTS
+            </div>
+
+            <h2 class="section-title" data-i18n="resultsTitle">
+                МЫ УЖЕ <span class="pink-text">ДОСТИГЛИ.</span>
+            </h2>
+
+            <div class="about-grid" style="margin-top:40px;">
+
+                <div>
+                    <h3 class="section-title" style="font-size:32px;">
+                        <span class="pink-text">WORKING</span><br>
+                        PROTOTYPE
+                    </h3>
+                </div>
+
+                <div class="about-text">
+                    <p data-i18n="resultsText">
+                        Мы собрали рабочий прототип FireGuard AI.
+                        Робот создаёт Wi-Fi сеть, открывает сайт управления,
+                        передаёт изображение с камеры, обнаруживает
+                        подозрительные оранжевые участки и отправляет
+                        фотографии в Google Gemini для проверки.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FUTURE PLANS -->
+
+        <section class="section values-section" id="future">
+
+            <div class="section-label" data-i18n="futureLabel">
+                09 — FUTURE PLANS
+            </div>
+
+            <h2 class="section-title" data-i18n="futureTitle">
+                ЧТО <span class="pink-text">ДАЛЬШЕ?</span>
+            </h2>
+
+            <div class="values-grid">
+
+                <article class="value-card">
+                    <div class="value-icon">📍</div>
+                    <h3>GPS</h3>
+                    <p data-i18n="future1">Добавление координат места возможного пожара в уведомления.</p>
+                    <span class="card-number">01</span>
+                </article>
+
+                <article class="value-card">
+                    <div class="value-icon">☀️</div>
+                    <h3 data-i18n="future2Title">Солнечная энергия</h3>
+                    <p data-i18n="future2">Установка солнечной панели для автономной работы на природе.</p>
+                    <span class="card-number">02</span>
+                </article>
+
+                <article class="value-card">
+                    <div class="value-icon">🌡️</div>
+                    <h3 data-i18n="future3Title">Тепловизор</h3>
+                    <p data-i18n="future3">Добавление тепловизионной камеры для обнаружения тепловых источников.</p>
+                    <span class="card-number">03</span>
+                </article>
+
+                <article class="value-card">
+                    <div class="value-icon">🛞</div>
+                    <h3 data-i18n="future4Title">Автономное движение</h3>
+                    <p data-i18n="future4">Разработка автоматического объезда препятствий.</p>
+                    <span class="card-number">04</span>
+                </article>
+
+                <article class="value-card">
+                    <div class="value-icon">🤖</div>
+                    <h3 data-i18n="future5Title">Сеть роботов</h3>
+                    <p data-i18n="future5">Создание нескольких роботов для совместного наблюдения за большой территорией.</p>
+                    <span class="card-number">05</span>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- GALLERY -->
+
+        <section class="section gallery-section" id="gallery">
+
+            <div class="section-label" data-i18n="galleryLabel">
+                10 — GALLERY
+            </div>
+
+            <h2 class="section-title" data-i18n="galleryTitle">
+                МОМЕНТЫ <span class="pink-text">SAMURYQ.</span>
+            </h2>
+
+            <p class="section-subtitle" data-i18n="gallerySubtitle">
+                Наша команда, роботы, работа и путь к общей цели.
+            </p>
+
+
+            <div class="gallery-grid">
+
+                <div class="gallery-item gallery-large">
+                    <img src="images/team.jpg.jpeg"
+                         alt="Команда SAMURYQ"
+                         class="gallery-photo"
+                         loading="lazy">
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/robot-robogame.jpeg"
+                         alt="Робот SAMURYQ Robogame"
+                         class="gallery-photo"
+                         loading="lazy">
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/robot2.jpeg"
+                         alt="Робот FireGuard AI"
+                         class="gallery-photo"
+                         loading="lazy">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section class="contact-section" id="contact">
+
+            <div class="contact-glow"></div>
+
+            <span class="small-label" data-i18n="contactLabel">
+                LET'S MAKE A CHANGE
+            </span>
+
+            <h2 data-i18n="contactTitle">
+                БУДУЩЕЕ<br>
+                <span class="pink-text">В НАШИХ РУКАХ.</span>
+            </h2>
+
+            <p data-i18n="contactDescription">
+                SAMURYQ — вместе ради природы и безопасного будущего.
+            </p>
+
+            <a href="#home" class="primary-btn" data-i18n="topButton">
+                Вернуться наверх ↑
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <a href="#home" class="logo">
+            SAMU<span>RYQ.</span>
+        </a>
+
+        <p>
+            © 2026 SAMURYQ TEAM. ALL RIGHTS RESERVED.
+        </p>
+
+        <a href="#home" class="footer-link" data-i18n="footerTop">
+            BACK TO TOP ↑
+        </a>
+
+    </footer>
+
+    <script src="translations.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
